@@ -1,13 +1,5 @@
 <div align="center">
 
-<!--
-  Once you have a portrait (see scripts/make_portrait.py), uncomment this
-  line and it will sit to the left of the stats, matching the layout at
-  github.com/andriidrok1:
-
-  <img src="./ascii.svg" width="460" alt="Terrance Luangrath"/>
--->
-
 <img src="./stats.svg" width="620" alt="Contributions in the last year"/>
 
 [portfolio](https://tksluangrath.github.io/) &nbsp;&middot;&nbsp;
@@ -18,17 +10,11 @@
 
 <img src="./hd-background.svg" width="620" alt="background"/>
 
-> Data scientist who cares why a model works, not just<br>
-> whether it does.
+Hi, I'm Terrance. I'm a data scientist with an M.S. in Data Science from UVA (2026) and a B.S. in Applied Mathematics from James Madison University.
 
-I hold an M.S. in Data Science from UVA (August 2026) and a B.S. in<br>
-Applied Mathematics from James Madison University. Lately I've been deep<br>
-in agent tooling: fine-tuning an LLM with LoRA to make one correct tool<br>
-call instead of hallucinating one, writing MCP servers that reconcile<br>
-real inference cost, and building local-only NLP pipelines that<br>
-transcribe, summarize, and graph what recurs across hours of video.<br>
-Outside of data science, I breakdance &mdash; there's something satisfying<br>
-about both finding patterns in datasets and nailing a new move.
+These days I spend most of my time on tools for LLM agents. I fine-tuned a model with LoRA so it picks the right tool call instead of making one up, and I wrote an MCP server that shows what my LLM usage is costing me. I also built Podscope, which transcribes YouTube videos and keeps track of the topics a channel keeps coming back to.
+
+When I'm not working with data, I'm usually breakdancing.
 
 <img src="./hd-stack.svg" width="620" alt="stack"/>
 
@@ -37,37 +23,22 @@ about both finding patterns in datasets and nailing a new move.
 <img src="./hd-projects.svg" width="620" alt="projects"/>
 
 **[LLM Cost Ledger](https://github.com/tksluangrath/llm-cost-carbon)** &nbsp;&middot;&nbsp; <samp>python, mcp</samp><br>
-MCP server that answers what an LLM call actually cost, reconciling<br>
-ccusage-captured usage logs from Claude Code, Codex, OpenCode, and Amp.<br>
-Local-only: no proxy, no cloud infrastructure, no telemetry.
+An MCP server that tells you how much your LLM calls cost. It reads your usage from Claude Code, Codex, OpenCode, and Amp through ccusage, and it all runs locally on your machine.
 
 **[Podscope](https://github.com/tksluangrath/podscope)** &nbsp;&middot;&nbsp; <samp>python, pyspark, neo4j</samp><br>
-Local NLP pipeline that transcribes YouTube videos, segments them by<br>
-topic, summarizes each two ways, extracts entities, and graphs what<br>
-recurs across a channel. No paid APIs: faster-whisper and a local Ollama<br>
-model do the work a hosted API usually would.
+Give it a YouTube link and you get back searchable notes. It transcribes the audio, splits it into topics, writes a summary for each one, and picks out the people, places, and companies that come up. Across a whole channel, it builds a graph of which names tend to appear together. It runs locally with faster-whisper and Ollama, so it's free to use.
 
 **[Frequency-Based Speech Isolation for Keyword Spotting](https://github.com/tksluangrath/ds6050-audio-projects)** &nbsp;&middot;&nbsp; <samp>python, pytorch</samp><br>
-CNN vs. Audio Spectrogram Transformer for keyword spotting under noisy<br>
-conditions, tested across three preprocessing strategies and five SNR<br>
-levels. The CNN won every configuration (93.42% clean, 81.94% at -5 dB<br>
-with bandpass filtering).
+A class team project where we compared a CNN against an Audio Spectrogram Transformer for picking out spoken keywords in noisy audio. We tried three preprocessing methods at five noise levels, and the CNN came out ahead every time, hitting 93.42% accuracy on clean audio and 81.94% at -5 dB SNR with a bandpass filter.
 
 **[Fraud Detection ML Pipeline](https://github.com/tksluangrath/fraud-detection-app)** &nbsp;&middot;&nbsp; <samp>python, azure</samp><br>
-Trained on 6.3M+ PaySim transactions, 94% recall and 0.99 ROC-AUC on a<br>
-severely imbalanced dataset (0.13% fraud). Shared train/serve pipeline on<br>
-Azure ML and Container Apps, so the deployed model always matches what<br>
-was validated in training.
+A fraud detection model trained on 6.3 million PaySim transactions, where only about 1 in 770 is fraud. It catches 94% of fraud cases with a ROC-AUC of 0.99. I trained it on Azure ML and deployed it as an API on Azure Container Apps.
 
 **[AURA-ED](https://github.com/XinnieMai/AURA-ED)** &nbsp;&middot;&nbsp; <samp>python, llm</samp><br>
-Clinical decision-support tool that synthesizes fragmented ED patient data<br>
-into structured early risk profiles, built on the Stanford MC-MED dataset<br>
-(118,385 adult ED visits).
+A class team project that helps emergency department staff spot high-risk patients earlier. It pulls patient data that's usually scattered across different places into one risk profile. We built it on Stanford's MC-MED dataset, which covers 118,385 adult ED visits.
 
 **[Oregon Trail Fitness](https://github.com/RichyKim12/Gold-Rush-Fitness)** &nbsp;&middot;&nbsp; <samp>fastapi, healthkit</samp><br>
-Built at HoosHack 2026. An Oregon Trail-themed iOS fitness tracker pulling<br>
-real step data from Apple HealthKit. I built the FastAPI backend and the<br>
-HealthKit integration.
+We built this at HoosHack 2026: an Oregon Trail-themed iOS fitness app that tracks your real step counts from Apple HealthKit. I handled the FastAPI backend and the HealthKit integration.
 
 <img src="./hd-stats.svg" width="620" alt="stats"/>
 
@@ -78,8 +49,5 @@ HealthKit integration.
 <img src="./langs.svg" width="620" alt="Top languages by bytes and by repo"/>
 
 <img src="./year.svg" width="620" alt="The last year, one character per day"/>
-
-</div>
-
 
 </div>
